@@ -2,6 +2,8 @@
 
 一个纯前端的 LED 矩阵动效库，包含 36 种程序化动画效果，支持悬浮预览与 Lottie 格式导出。
 
+![LED Matrix Animation Preview](led-matrix.jpg)
+
 ## 功能特性
 
 - **36 种动效**：涵盖波浪、螺旋、扫描、箭头、涟漪、噪点等多种类型
